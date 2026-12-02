@@ -30,4 +30,5 @@ target/
 pom.xml
 pom.xml.asc
 *.jar
+*.db
 
